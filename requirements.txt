@@ -1,0 +1,93 @@
+# 🔥 INSTAGRAM REPORT BOT REQUIREMENTS
+# Advanced Telegram Bot with Instagram Reporting System
+
+# Core Telegram Bot Framework
+pyTelegramBotAPI==4.15.2
+python-telegram-bot==20.7
+
+# HTTP Requests & Networking
+requests==2.31.0
+urllib3==1.26.18
+aiohttp==3.9.1
+httpx==0.25.2
+
+# Data Processing & Utilities
+pandas==2.1.4
+numpy==1.25.2
+openpyxl==3.1.2
+
+# Advanced Features
+selenium==4.15.2
+webdriver-manager==4.0.1
+beautifulsoup4==4.12.2
+lxml==4.9.3
+
+# Proxy & Networking Support
+pysocks==1.7.1
+socksio==1.0.0
+aiohttp-socks==0.8.3
+
+# Security & Cryptography
+cryptography==41.0.7
+pycryptodome==3.19.0
+hashlib==20081119
+
+# Date & Time Handling
+python-dateutil==2.8.2
+pytz==2023.3
+tzlocal==5.2
+
+# Async & Performance
+asyncio==3.4.3
+threading==3.9.7
+concurrent-log-handler==0.9.24
+
+# Logging & Monitoring
+loguru==0.7.2
+structlog==23.2.0
+
+# Data Serialization
+ujson==5.8.0
+orjson==3.9.10
+rapidjson==1.9
+
+# Web Technologies
+websockets==12.0
+trio==0.22.2
+
+# Utility Libraries
+click==8.1.7
+colorama==0.4.6
+tqdm==4.66.1
+progress==1.6
+
+# Advanced Instagram Features
+instagrapi==1.16.40
+instagram-private-api==1.6.0
+instagram-api==1.0.2
+
+# Image Processing (Optional)
+Pillow==10.1.0
+opencv-python==4.8.1.78
+imageio==2.33.1
+
+# Database Support (Optional)
+sqlalchemy==2.0.23
+dataset==1.6.2
+tinydb==4.8.0
+
+# Configuration Management
+pyyaml==6.0.1
+toml==0.10.2
+configparser==6.0.0
+
+# Testing & Development
+pytest==7.4.3
+pytest-asyncio==0.21.1
+black==23.11.0
+flake8==6.1.0
+
+# Performance Optimization
+psutil==5.9.6
+gputil==1.4.0
+py-cpuinfo==9.0.0
